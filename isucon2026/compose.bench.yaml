@@ -1,0 +1,10 @@
+services:
+  bench:
+    build:
+      context: .
+      dockerfile: ../docker/bench.Dockerfile
+    profiles: ["bench"]
+    depends_on:
+      router:
+        condition: service_healthy
+    network_mode: service:router

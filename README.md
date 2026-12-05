@@ -4,6 +4,7 @@
 
 Dockerfile for [ISUCON](http://isucon.net/)
 
+- [ISUCON2026](https://github.com/matsuu/docker-isucon/tree/main/isucon2026)
 - [ISUCON4-qualifier](https://github.com/matsuu/docker-isucon/tree/master/isucon4-qualifier)
 - [ISUCON7-qualifier](https://github.com/matsuu/docker-isucon/tree/master/isucon7-qualifier)
 - [ISUCON8-final](https://github.com/isucon/isucon8-final/tree/master/webapp)
