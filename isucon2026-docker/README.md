@@ -1,4 +1,4 @@
-# docker-isucon/isucon2026
+# docker-isucon/isucon2026-docker
 
 ISUCON2026の公式Docker Compose環境を単一サーバで構築し、ベンチマーカーをコンテナから実行するための設定です。ホストにはDocker、Docker Compose、git、makeだけを使用します。
 
